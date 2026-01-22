@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Optizon Digital Marketing | SEO, Local SEO & Meta Ads</title>
+
+  <meta name="description" content="Optizon Digital Marketing provides SEO, Local SEO (Google My Business) and Meta Ads services to help businesses generate high-quality leads and growth.">
+  <meta name="keywords" content="SEO services, Local SEO, Google My Business, Meta Ads, Facebook Ads, Digital Marketing Freelancer">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f5f7fb;
+      color: #333;
+    }
+    header {
+      background: linear-gradient(135deg, #0d6efd, #0047b3);
+      color: #fff;
+      padding: 50px 20px;
+      text-align: center;
+    }
+    section {
+      padding: 60px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    h2 {
+      text-align: center;
+      margin-bottom: 40px;
+      color: #0d6efd;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+    }
+    .card {
+      background: #fff;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+    }
+    .card h3 {
+      margin-top: 0;
+      color: #0047b3;
+    }
+    .cta {
+      background: #0d6efd;
+      color: #fff;
+      text-align: center;
+      padding: 50px 20px;
+    }
+    form {
+      max-width: 500px;
+      margin: auto;
+    }
+    input, textarea {
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 15px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+    }
+    button {
+      width: 100%;
+      padding: 14px;
+      background: #0047b3;
+      color: #fff;
+      border: none;
+      border-radius: 6px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    footer {
+      background: #222;
+      color: #fff;
+      text-align: center;
+      padding: 25px 15px;
+    }
+    a {
+      color: #0d6efd;
+      text-decoration: none;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Optizon Digital Marketing</h1>
+  <p>SEO • Local SEO (GMB) • Meta Ads</p>
+  <p>Helping Local & Global Businesses Get More Leads & Visibility</p>
+  <p><strong>📞 WhatsApp:</strong> +91 XXXXXXXXXX</p>
+</header>
+
+<section>
+  <h2>Our Services</h2>
+  <div class="grid">
+
+    <div class="card">
+      <h3>SEO Services</h3>
+      <p>On-page, off-page and technical SEO strategies to rank your website on Google and drive organic traffic.</p>
+    </div>
+
+    <div class="card">
+      <h3>Local SEO & Google My Business</h3>
+      <p>GMB setup, optimization, local keyword ranking, reviews strategy and map pack visibility.</p>
+    </div>
+
+    <div class="card">
+      <h3>Meta Ads (Facebook & Instagram)</h3>
+      <p>High-converting lead and sales campaigns with precise audience targeting and ad creatives.</p>
+    </div>
+
+    <div class="card">
+      <h3>Lead Generation Strategy</h3>
+      <p>Complete funnel setup combining SEO, local search and paid ads to maximize ROI.</p>
+    </div>
+
+  </div>
+</section>
+
+<section>
+  <h2>Why Optizon?</h2>
+  <div class="grid">
+
+    <div class="card">✔ Result-Focused Marketing Strategy</div>
+    <div class="card">✔ Local & International Client Experience</div>
+    <div class="card">✔ Transparent Reporting & Insights</div>
+    <div class="card">✔ Affordable Freelance Pricing</div>
+
+  </div>
+</section>
+
+<section class="cta">
+  <h2>Get a Free Consultation</h2>
+  <p>Tell us about your business and we’ll suggest the right strategy</p>
+
+  <!-- Netlify Form -->
+  <form name="contact" method="POST" data-netlify="true">
+    <input type="text" name="name" placeholder="Your Name" required>
+    <input type="email" name="email" placeholder="Your Email" required>
+    <input type="text" name="service" placeholder="SEO / Local SEO / Meta Ads">
+    <textarea name="message" placeholder="Your Requirement"></textarea>
+    <button type="submit">Request Consultation</button>
+  </form>
+</section>
+
+<footer>
+  <p>© 2026 Optizon Digital Marketing</p>
+  <p>Email: yourmail@example.com</p>
+</footer>
+
+</body>
+</html>
